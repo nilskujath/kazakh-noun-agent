@@ -1,0 +1,610 @@
+{
+ "seed_lemmas": 25,
+ "back_vowels": "аоұуы",
+ "front_vowels": "әеёиіөүэюя",
+ "classes": [
+  "аәеёиіоуыөұүэюя",
+  "бвгғдъжзлмнңрйь",
+  "пфкқстхһцчшщ"
+ ],
+ "suffixes": [
+  {
+   "slot": "ABL",
+   "context": [],
+   "suffix": "дан",
+   "support": 22,
+   "against": 26
+  },
+  {
+   "slot": "ABL",
+   "context": [
+    "back"
+   ],
+   "suffix": "дан",
+   "support": 22,
+   "against": 4
+  },
+  {
+   "slot": "ABL",
+   "context": [
+    "back",
+    "аәеёиіоуыөұүэюя"
+   ],
+   "suffix": "дан",
+   "support": 4,
+   "against": 0
+  },
+  {
+   "slot": "ABL",
+   "context": [
+    "back",
+    "бвгғдъжзлмнңрйь"
+   ],
+   "suffix": "дан",
+   "support": 18,
+   "against": 2
+  },
+  {
+   "slot": "ABL",
+   "context": [
+    "back",
+    "пфкқстхһцчшщ"
+   ],
+   "suffix": "тан",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "ABL",
+   "context": [
+    "front"
+   ],
+   "suffix": "ден",
+   "support": 18,
+   "against": 4
+  },
+  {
+   "slot": "ABL",
+   "context": [
+    "front",
+    "аәеёиіоуыөұүэюя"
+   ],
+   "suffix": "ден",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "ABL",
+   "context": [
+    "front",
+    "бвгғдъжзлмнңрйь"
+   ],
+   "suffix": "ден",
+   "support": 16,
+   "against": 2
+  },
+  {
+   "slot": "ABL",
+   "context": [
+    "front",
+    "пфкқстхһцчшщ"
+   ],
+   "suffix": "тен",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "ACC",
+   "context": [],
+   "suffix": "ды",
+   "support": 22,
+   "against": 26
+  },
+  {
+   "slot": "ACC",
+   "context": [
+    "back"
+   ],
+   "suffix": "ды",
+   "support": 22,
+   "against": 4
+  },
+  {
+   "slot": "ACC",
+   "context": [
+    "back",
+    "аәеёиіоуыөұүэюя"
+   ],
+   "suffix": "ды",
+   "support": 2,
+   "against": 2
+  },
+  {
+   "slot": "ACC",
+   "context": [
+    "back",
+    "бвгғдъжзлмнңрйь"
+   ],
+   "suffix": "ды",
+   "support": 20,
+   "against": 0
+  },
+  {
+   "slot": "ACC",
+   "context": [
+    "back",
+    "пфкқстхһцчшщ"
+   ],
+   "suffix": "ты",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "ACC",
+   "context": [
+    "front"
+   ],
+   "suffix": "ді",
+   "support": 18,
+   "against": 4
+  },
+  {
+   "slot": "ACC",
+   "context": [
+    "front",
+    "аәеёиіоуыөұүэюя"
+   ],
+   "suffix": "ні",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "ACC",
+   "context": [
+    "front",
+    "бвгғдъжзлмнңрйь"
+   ],
+   "suffix": "ді",
+   "support": 18,
+   "against": 0
+  },
+  {
+   "slot": "ACC",
+   "context": [
+    "front",
+    "пфкқстхһцчшщ"
+   ],
+   "suffix": "ті",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "DAT",
+   "context": [],
+   "suffix": "ға",
+   "support": 24,
+   "against": 24
+  },
+  {
+   "slot": "DAT",
+   "context": [
+    "back"
+   ],
+   "suffix": "ға",
+   "support": 24,
+   "against": 2
+  },
+  {
+   "slot": "DAT",
+   "context": [
+    "back",
+    "аәеёиіоуыөұүэюя"
+   ],
+   "suffix": "ға",
+   "support": 4,
+   "against": 0
+  },
+  {
+   "slot": "DAT",
+   "context": [
+    "back",
+    "бвгғдъжзлмнңрйь"
+   ],
+   "suffix": "ға",
+   "support": 20,
+   "against": 0
+  },
+  {
+   "slot": "DAT",
+   "context": [
+    "back",
+    "пфкқстхһцчшщ"
+   ],
+   "suffix": "қа",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "DAT",
+   "context": [
+    "front"
+   ],
+   "suffix": "ге",
+   "support": 20,
+   "against": 2
+  },
+  {
+   "slot": "DAT",
+   "context": [
+    "front",
+    "аәеёиіоуыөұүэюя"
+   ],
+   "suffix": "ге",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "DAT",
+   "context": [
+    "front",
+    "бвгғдъжзлмнңрйь"
+   ],
+   "suffix": "ге",
+   "support": 18,
+   "against": 0
+  },
+  {
+   "slot": "DAT",
+   "context": [
+    "front",
+    "пфкқстхһцчшщ"
+   ],
+   "suffix": "ке",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "GEN",
+   "context": [],
+   "suffix": "дың",
+   "support": 20,
+   "against": 28
+  },
+  {
+   "slot": "GEN",
+   "context": [
+    "back"
+   ],
+   "suffix": "дың",
+   "support": 20,
+   "against": 6
+  },
+  {
+   "slot": "GEN",
+   "context": [
+    "back",
+    "аәеёиіоуыөұүэюя"
+   ],
+   "suffix": "дың",
+   "support": 2,
+   "against": 2
+  },
+  {
+   "slot": "GEN",
+   "context": [
+    "back",
+    "бвгғдъжзлмнңрйь"
+   ],
+   "suffix": "дың",
+   "support": 18,
+   "against": 2
+  },
+  {
+   "slot": "GEN",
+   "context": [
+    "back",
+    "пфкқстхһцчшщ"
+   ],
+   "suffix": "тың",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "GEN",
+   "context": [
+    "front"
+   ],
+   "suffix": "дің",
+   "support": 16,
+   "against": 6
+  },
+  {
+   "slot": "GEN",
+   "context": [
+    "front",
+    "аәеёиіоуыөұүэюя"
+   ],
+   "suffix": "нің",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "GEN",
+   "context": [
+    "front",
+    "бвгғдъжзлмнңрйь"
+   ],
+   "suffix": "дің",
+   "support": 16,
+   "against": 2
+  },
+  {
+   "slot": "GEN",
+   "context": [
+    "front",
+    "пфкқстхһцчшщ"
+   ],
+   "suffix": "тің",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "INST",
+   "context": [],
+   "suffix": "мен",
+   "support": 40,
+   "against": 8
+  },
+  {
+   "slot": "INST",
+   "context": [
+    "back"
+   ],
+   "suffix": "мен",
+   "support": 22,
+   "against": 4
+  },
+  {
+   "slot": "INST",
+   "context": [
+    "back",
+    "аәеёиіоуыөұүэюя"
+   ],
+   "suffix": "мен",
+   "support": 4,
+   "against": 0
+  },
+  {
+   "slot": "INST",
+   "context": [
+    "back",
+    "бвгғдъжзлмнңрйь"
+   ],
+   "suffix": "мен",
+   "support": 18,
+   "against": 2
+  },
+  {
+   "slot": "INST",
+   "context": [
+    "back",
+    "пфкқстхһцчшщ"
+   ],
+   "suffix": "пен",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "INST",
+   "context": [
+    "front"
+   ],
+   "suffix": "мен",
+   "support": 18,
+   "against": 4
+  },
+  {
+   "slot": "INST",
+   "context": [
+    "front",
+    "аәеёиіоуыөұүэюя"
+   ],
+   "suffix": "мен",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "INST",
+   "context": [
+    "front",
+    "бвгғдъжзлмнңрйь"
+   ],
+   "suffix": "мен",
+   "support": 16,
+   "against": 2
+  },
+  {
+   "slot": "INST",
+   "context": [
+    "front",
+    "пфкқстхһцчшщ"
+   ],
+   "suffix": "пен",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "LOC",
+   "context": [],
+   "suffix": "да",
+   "support": 24,
+   "against": 24
+  },
+  {
+   "slot": "LOC",
+   "context": [
+    "back"
+   ],
+   "suffix": "да",
+   "support": 24,
+   "against": 2
+  },
+  {
+   "slot": "LOC",
+   "context": [
+    "back",
+    "аәеёиіоуыөұүэюя"
+   ],
+   "suffix": "да",
+   "support": 4,
+   "against": 0
+  },
+  {
+   "slot": "LOC",
+   "context": [
+    "back",
+    "бвгғдъжзлмнңрйь"
+   ],
+   "suffix": "да",
+   "support": 20,
+   "against": 0
+  },
+  {
+   "slot": "LOC",
+   "context": [
+    "back",
+    "пфкқстхһцчшщ"
+   ],
+   "suffix": "та",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "LOC",
+   "context": [
+    "front"
+   ],
+   "suffix": "де",
+   "support": 20,
+   "against": 2
+  },
+  {
+   "slot": "LOC",
+   "context": [
+    "front",
+    "аәеёиіоуыөұүэюя"
+   ],
+   "suffix": "де",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "LOC",
+   "context": [
+    "front",
+    "бвгғдъжзлмнңрйь"
+   ],
+   "suffix": "де",
+   "support": 18,
+   "against": 0
+  },
+  {
+   "slot": "LOC",
+   "context": [
+    "front",
+    "пфкқстхһцчшщ"
+   ],
+   "suffix": "те",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "PL",
+   "context": [],
+   "suffix": "дар",
+   "support": 6,
+   "against": 17
+  },
+  {
+   "slot": "PL",
+   "context": [
+    "back"
+   ],
+   "suffix": "дар",
+   "support": 6,
+   "against": 7
+  },
+  {
+   "slot": "PL",
+   "context": [
+    "back",
+    "аәеёиіоуыөұүэюя"
+   ],
+   "suffix": "лар",
+   "support": 4,
+   "against": 0
+  },
+  {
+   "slot": "PL",
+   "context": [
+    "back",
+    "бвгғдъжзлмнңрйь"
+   ],
+   "suffix": "дар",
+   "support": 6,
+   "against": 1
+  },
+  {
+   "slot": "PL",
+   "context": [
+    "back",
+    "пфкқстхһцчшщ"
+   ],
+   "suffix": "тар",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "PL",
+   "context": [
+    "front"
+   ],
+   "suffix": "дер",
+   "support": 5,
+   "against": 5
+  },
+  {
+   "slot": "PL",
+   "context": [
+    "front",
+    "аәеёиіоуыөұүэюя"
+   ],
+   "suffix": "лер",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "PL",
+   "context": [
+    "front",
+    "бвгғдъжзлмнңрйь"
+   ],
+   "suffix": "дер",
+   "support": 5,
+   "against": 2
+  },
+  {
+   "slot": "PL",
+   "context": [
+    "front",
+    "пфкқстхһцчшщ"
+   ],
+   "suffix": "тер",
+   "support": 1,
+   "against": 0
+  }
+ ],
+ "notes": "Working only from general knowledge of Kazakh phonology (no access to the seed), I assume:\n\n1. Vowel harmony\n- Back vowels: а, о, ұ, у, ы. I include у as back (Kazakh /u, ʊw/ historically back; it does not co-occur with front vowels in native roots). The duplication of ы/і in the fields is just to ensure they are covered; the intended sets are:\n  • back_vowels: а, о, ұ, у, ы\n  • front_vowels: ә, е, ө, ü (ү), і, и, э plus the Russian front-like letters ё, ю, я, which I tentatively treat as front for harmony.\n\n2. Plural and case allomorphy\nThe main alternations in native Kazakh suffixes are:\n- Initial consonant of suffix: л ~ д ~ т (e.g. plural -лар/-лер, -дар/-дер, -тар/-тер; locative -да/-де, -та/-те, etc.).\n- Harmony of the suffix vowel: back vs front, determined by the last vowel of the stem.\n- The choice between l/d/t is conditioned largely by the last segment of the stem (vowel vs type of consonant).\n\n3. Final segment classes (\"classes\" field)\nI propose three practical classes that would drive the choice of suffix-initial consonant for plurals and cases:\n\nClass 1: Vowel-final stems – use -лар/-лер type.\n- Letters: а ә е ё и і о у ы ө ұ ү э ю я\n- Rationale: In native Kazakh, vowel-final stems typically take -лар/-лер for plural (e.g. бала-лар, қала-лар). For case suffixes with initial consonant, the pattern generally matches the \"vowel/sonorant\" behaviour, but for the plural specifically there is a special -лар/-лер series after vowels.\n\nClass 2: \"Voiced or sonorant\" consonant-final stems – use -дар/-дер type.\n- Letters: б в г ғ д ж з л м н ң р й ъ ь\n- Rationale:\n  • Voiced obstruents: б, в, г, ғ, д, ж, з prefer a voiced suffix-initial [d] rather than [t].\n  • Sonorants: л, м, н, ң, р, й pattern with voiced context in plural and many case suffixes (e.g. адам-дар, ауыл-дар, ән-дер).\n  • Russian signs ъ, ь are included here as they are orthographic only and do not change voicing; effectively they allow the preceding segment to condition the suffix, but for a simple letter-based model they can safely be grouped with voiced/neutral symbols.\n\nClass 3: \"Voiceless\" consonant-final stems – use -тар/-тер type.\n- Letters: п ф к қ с т х һ ц ч ш щ\n- Rationale: These are voiceless obstruents or affricates; they condition a voiceless initial in the suffix (plural -тар/-тер, locative -та/-те, etc.).\n\n4. Coverage of letters not typically Kazakh\n- ф, х, һ, ц, ч, щ come from Russian/other loans but behave phonologically as voiceless obstruents for suffix alternations, so they are in the voiceless class.\n- ё, ю, я are treated as front-vowel letters for harmony, consistent with their /jo, ju, ja/ realization and general Turkic tendencies in loans spelled with these.\n\n5. Expected mapping to suffixes (informal)\n- If the last vowel is in back_vowels, use back suffix vowels (-лар/-дар/-тар, -да/-та, etc.).\n- If the last vowel is in front_vowels, use front suffix vowels (-лер/-дер/-тер, -де/-те, etc.).\n- If the last letter is in Class 1 (vowel), use the -лар/-лер series of plural.\n- If the last letter is in Class 2 (voiced/sonorant), use the -дар/-дер series.\n- If the last letter is in Class 3 (voiceless), use the -тар/-тер series.\n\n6. Doubts / edge cases\n- The exact treatment of и and у in the harmony sets can be subtle (historically diphthongs), but in a purely orthographic model they must be forced into either front or back; I follow the usual pedagogical rule: и = front, у = back.\n- For ъ and ь, a more phonologically accurate implementation would ignore them and look to the preceding vowel or consonant; here they are simply parked in the voiced/neutral class as a technical compromise.\n- Some loans with я, ю, ё may not strictly follow native harmony, but treating them as front is the least misleading default without seed data.\n\nWithout access to the actual seed and testing tools, this is my best phonologically motivated grouping that should work reasonably well for native Kazakh vocabulary and many loans.",
+ "held_out_accuracy": 0.8457,
+ "history": []
+}

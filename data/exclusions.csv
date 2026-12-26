@@ -1,0 +1,26 @@
+lemma,category,reason
+әйел,corrupt,SG.LOC is `әйәйелде` (duplicated syllable)
+әдебиет,corrupt,SG.DAT is `әдебиеткеге`; PL.DAT and PL.ACC hold forms of other cases
+сусиыр,corrupt,PL.GEN is `сиырлардың` (first syllable lost)
+еңбектес,corrupt,PL.INST is `еңбектестермер` (`-мер` for `-мен`)
+қызметтес,corrupt,PL.INST is `қызметтестермер` (`-мер` for `-мен`)
+өңеш,corrupt,PL.INST is `өңештермер` (`-мер` for `-мен`)
+ақиқатшыл,corrupt,PL.NOM equals the lemma (plural marker absent)
+қанішер,corrupt,PL.NOM equals the lemma (plural marker absent)
+бесбұрыш,corrupt,PL.DAT is `бесбұрыштардың` (a genitive form)
+айғыр,corrupt,SG.ABL is `айғырда` (a locative form)
+үкім,corrupt,PL.DAT is `үкіммдерге` (doubled letter)
+салт,corrupt,PL.NOM is `салтттар` (tripled letter)
+баға,corrupt,PL.ACC/LOC/ABL/INST hold singular forms
+орын,out_of_scope,"SG forms carry possessive morphology (`орнының`, `орнына`)"
+біз,pronoun,"pronoun `we` (also noun `awl`): conflicting duplicate entries"
+мен,pronoun,personal pronoun with irregular forms (`маған`)
+сен,pronoun,personal pronoun with irregular forms (`саған`)
+ол,pronoun,personal pronoun with irregular forms (`оған`)
+олар,pronoun,personal pronoun; PL.GEN is also a typo (`олырдың`)
+бұл,pronoun,demonstrative pronoun with irregular forms (`бұған`)
+бір-бір,pronoun,reciprocal pronoun with possessive morphology
+кім,pronoun,interrogative pronoun
+не,pronoun,interrogative pronoun
+ешкім,pronoun,negative pronoun
+ҡорот,not_kazakh,"Bashkir entry (`ҡ` is not a Kazakh letter)"

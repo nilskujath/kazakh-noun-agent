@@ -1,0 +1,9 @@
+__pycache__/
+.env
+models.json
+results/cache.sqlite
+results/*/*_runweb.json*
+
+venv/
+.venv/
+.idea/

@@ -1,0 +1,963 @@
+{
+ "seed_lemmas": 25,
+ "back_vowels": "",
+ "front_vowels": "",
+ "classes": [],
+ "suffixes": [
+  {
+   "slot": "ABL",
+   "context": [],
+   "suffix": "дан",
+   "support": 22,
+   "against": 26
+  },
+  {
+   "slot": "ABL",
+   "context": [
+    "unknown"
+   ],
+   "suffix": "дан",
+   "support": 22,
+   "against": 26
+  },
+  {
+   "slot": "ABL",
+   "context": [
+    "unknown",
+    "а"
+   ],
+   "suffix": "дан",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "ABL",
+   "context": [
+    "unknown",
+    "е"
+   ],
+   "suffix": "ден",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "ABL",
+   "context": [
+    "unknown",
+    "з"
+   ],
+   "suffix": "дан",
+   "support": 2,
+   "against": 2
+  },
+  {
+   "slot": "ABL",
+   "context": [
+    "unknown",
+    "к"
+   ],
+   "suffix": "тен",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "ABL",
+   "context": [
+    "unknown",
+    "л"
+   ],
+   "suffix": "дан",
+   "support": 2,
+   "against": 2
+  },
+  {
+   "slot": "ABL",
+   "context": [
+    "unknown",
+    "м"
+   ],
+   "suffix": "нен",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "ABL",
+   "context": [
+    "unknown",
+    "н"
+   ],
+   "suffix": "нан",
+   "support": 2,
+   "against": 1
+  },
+  {
+   "slot": "ABL",
+   "context": [
+    "unknown",
+    "р"
+   ],
+   "suffix": "дан",
+   "support": 14,
+   "against": 12
+  },
+  {
+   "slot": "ABL",
+   "context": [
+    "unknown",
+    "у"
+   ],
+   "suffix": "дан",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "ABL",
+   "context": [
+    "unknown",
+    "ы"
+   ],
+   "suffix": "дан",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "ABL",
+   "context": [
+    "unknown",
+    "і"
+   ],
+   "suffix": "ден",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "ABL",
+   "context": [
+    "unknown",
+    "қ"
+   ],
+   "suffix": "тан",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "ACC",
+   "context": [],
+   "suffix": "ды",
+   "support": 22,
+   "against": 26
+  },
+  {
+   "slot": "ACC",
+   "context": [
+    "unknown"
+   ],
+   "suffix": "ды",
+   "support": 22,
+   "against": 26
+  },
+  {
+   "slot": "ACC",
+   "context": [
+    "unknown",
+    "а"
+   ],
+   "suffix": "ны",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "ACC",
+   "context": [
+    "unknown",
+    "е"
+   ],
+   "suffix": "ні",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "ACC",
+   "context": [
+    "unknown",
+    "з"
+   ],
+   "suffix": "ды",
+   "support": 2,
+   "against": 2
+  },
+  {
+   "slot": "ACC",
+   "context": [
+    "unknown",
+    "к"
+   ],
+   "suffix": "ті",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "ACC",
+   "context": [
+    "unknown",
+    "л"
+   ],
+   "suffix": "ды",
+   "support": 2,
+   "against": 2
+  },
+  {
+   "slot": "ACC",
+   "context": [
+    "unknown",
+    "м"
+   ],
+   "suffix": "ді",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "ACC",
+   "context": [
+    "unknown",
+    "н"
+   ],
+   "suffix": "ды",
+   "support": 2,
+   "against": 1
+  },
+  {
+   "slot": "ACC",
+   "context": [
+    "unknown",
+    "р"
+   ],
+   "suffix": "ды",
+   "support": 14,
+   "against": 12
+  },
+  {
+   "slot": "ACC",
+   "context": [
+    "unknown",
+    "у"
+   ],
+   "suffix": "ды",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "ACC",
+   "context": [
+    "unknown",
+    "ы"
+   ],
+   "suffix": "ны",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "ACC",
+   "context": [
+    "unknown",
+    "і"
+   ],
+   "suffix": "ні",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "ACC",
+   "context": [
+    "unknown",
+    "қ"
+   ],
+   "suffix": "ты",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "DAT",
+   "context": [],
+   "suffix": "ға",
+   "support": 24,
+   "against": 24
+  },
+  {
+   "slot": "DAT",
+   "context": [
+    "unknown"
+   ],
+   "suffix": "ға",
+   "support": 24,
+   "against": 24
+  },
+  {
+   "slot": "DAT",
+   "context": [
+    "unknown",
+    "а"
+   ],
+   "suffix": "ға",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "DAT",
+   "context": [
+    "unknown",
+    "е"
+   ],
+   "suffix": "ге",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "DAT",
+   "context": [
+    "unknown",
+    "з"
+   ],
+   "suffix": "ға",
+   "support": 2,
+   "against": 2
+  },
+  {
+   "slot": "DAT",
+   "context": [
+    "unknown",
+    "к"
+   ],
+   "suffix": "ке",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "DAT",
+   "context": [
+    "unknown",
+    "л"
+   ],
+   "suffix": "ға",
+   "support": 2,
+   "against": 2
+  },
+  {
+   "slot": "DAT",
+   "context": [
+    "unknown",
+    "м"
+   ],
+   "suffix": "ге",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "DAT",
+   "context": [
+    "unknown",
+    "н"
+   ],
+   "suffix": "ға",
+   "support": 2,
+   "against": 1
+  },
+  {
+   "slot": "DAT",
+   "context": [
+    "unknown",
+    "р"
+   ],
+   "suffix": "ға",
+   "support": 14,
+   "against": 12
+  },
+  {
+   "slot": "DAT",
+   "context": [
+    "unknown",
+    "у"
+   ],
+   "suffix": "ға",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "DAT",
+   "context": [
+    "unknown",
+    "ы"
+   ],
+   "suffix": "ға",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "DAT",
+   "context": [
+    "unknown",
+    "і"
+   ],
+   "suffix": "ге",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "DAT",
+   "context": [
+    "unknown",
+    "қ"
+   ],
+   "suffix": "қа",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "GEN",
+   "context": [],
+   "suffix": "дың",
+   "support": 20,
+   "against": 28
+  },
+  {
+   "slot": "GEN",
+   "context": [
+    "unknown"
+   ],
+   "suffix": "дың",
+   "support": 20,
+   "against": 28
+  },
+  {
+   "slot": "GEN",
+   "context": [
+    "unknown",
+    "а"
+   ],
+   "suffix": "ның",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "GEN",
+   "context": [
+    "unknown",
+    "е"
+   ],
+   "suffix": "нің",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "GEN",
+   "context": [
+    "unknown",
+    "з"
+   ],
+   "suffix": "дың",
+   "support": 2,
+   "against": 2
+  },
+  {
+   "slot": "GEN",
+   "context": [
+    "unknown",
+    "к"
+   ],
+   "suffix": "тің",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "GEN",
+   "context": [
+    "unknown",
+    "л"
+   ],
+   "suffix": "дың",
+   "support": 2,
+   "against": 2
+  },
+  {
+   "slot": "GEN",
+   "context": [
+    "unknown",
+    "м"
+   ],
+   "suffix": "нің",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "GEN",
+   "context": [
+    "unknown",
+    "н"
+   ],
+   "suffix": "ның",
+   "support": 2,
+   "against": 1
+  },
+  {
+   "slot": "GEN",
+   "context": [
+    "unknown",
+    "р"
+   ],
+   "suffix": "дың",
+   "support": 14,
+   "against": 12
+  },
+  {
+   "slot": "GEN",
+   "context": [
+    "unknown",
+    "у"
+   ],
+   "suffix": "дың",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "GEN",
+   "context": [
+    "unknown",
+    "ы"
+   ],
+   "suffix": "ның",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "GEN",
+   "context": [
+    "unknown",
+    "і"
+   ],
+   "suffix": "нің",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "GEN",
+   "context": [
+    "unknown",
+    "қ"
+   ],
+   "suffix": "тың",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "INST",
+   "context": [],
+   "suffix": "мен",
+   "support": 40,
+   "against": 8
+  },
+  {
+   "slot": "INST",
+   "context": [
+    "unknown"
+   ],
+   "suffix": "мен",
+   "support": 40,
+   "against": 8
+  },
+  {
+   "slot": "INST",
+   "context": [
+    "unknown",
+    "а"
+   ],
+   "suffix": "мен",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "INST",
+   "context": [
+    "unknown",
+    "е"
+   ],
+   "suffix": "мен",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "INST",
+   "context": [
+    "unknown",
+    "з"
+   ],
+   "suffix": "бен",
+   "support": 4,
+   "against": 0
+  },
+  {
+   "slot": "INST",
+   "context": [
+    "unknown",
+    "к"
+   ],
+   "suffix": "пен",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "INST",
+   "context": [
+    "unknown",
+    "л"
+   ],
+   "suffix": "мен",
+   "support": 4,
+   "against": 0
+  },
+  {
+   "slot": "INST",
+   "context": [
+    "unknown",
+    "м"
+   ],
+   "suffix": "мен",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "INST",
+   "context": [
+    "unknown",
+    "н"
+   ],
+   "suffix": "мен",
+   "support": 3,
+   "against": 0
+  },
+  {
+   "slot": "INST",
+   "context": [
+    "unknown",
+    "р"
+   ],
+   "suffix": "мен",
+   "support": 26,
+   "against": 0
+  },
+  {
+   "slot": "INST",
+   "context": [
+    "unknown",
+    "у"
+   ],
+   "suffix": "мен",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "INST",
+   "context": [
+    "unknown",
+    "ы"
+   ],
+   "suffix": "мен",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "INST",
+   "context": [
+    "unknown",
+    "і"
+   ],
+   "suffix": "мен",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "INST",
+   "context": [
+    "unknown",
+    "қ"
+   ],
+   "suffix": "пен",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "LOC",
+   "context": [],
+   "suffix": "да",
+   "support": 24,
+   "against": 24
+  },
+  {
+   "slot": "LOC",
+   "context": [
+    "unknown"
+   ],
+   "suffix": "да",
+   "support": 24,
+   "against": 24
+  },
+  {
+   "slot": "LOC",
+   "context": [
+    "unknown",
+    "а"
+   ],
+   "suffix": "да",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "LOC",
+   "context": [
+    "unknown",
+    "е"
+   ],
+   "suffix": "де",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "LOC",
+   "context": [
+    "unknown",
+    "з"
+   ],
+   "suffix": "да",
+   "support": 2,
+   "against": 2
+  },
+  {
+   "slot": "LOC",
+   "context": [
+    "unknown",
+    "к"
+   ],
+   "suffix": "те",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "LOC",
+   "context": [
+    "unknown",
+    "л"
+   ],
+   "suffix": "да",
+   "support": 2,
+   "against": 2
+  },
+  {
+   "slot": "LOC",
+   "context": [
+    "unknown",
+    "м"
+   ],
+   "suffix": "де",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "LOC",
+   "context": [
+    "unknown",
+    "н"
+   ],
+   "suffix": "да",
+   "support": 2,
+   "against": 1
+  },
+  {
+   "slot": "LOC",
+   "context": [
+    "unknown",
+    "р"
+   ],
+   "suffix": "да",
+   "support": 14,
+   "against": 12
+  },
+  {
+   "slot": "LOC",
+   "context": [
+    "unknown",
+    "у"
+   ],
+   "suffix": "да",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "LOC",
+   "context": [
+    "unknown",
+    "ы"
+   ],
+   "suffix": "да",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "LOC",
+   "context": [
+    "unknown",
+    "і"
+   ],
+   "suffix": "де",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "LOC",
+   "context": [
+    "unknown",
+    "қ"
+   ],
+   "suffix": "та",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "PL",
+   "context": [],
+   "suffix": "дар",
+   "support": 6,
+   "against": 17
+  },
+  {
+   "slot": "PL",
+   "context": [
+    "unknown"
+   ],
+   "suffix": "дар",
+   "support": 6,
+   "against": 17
+  },
+  {
+   "slot": "PL",
+   "context": [
+    "unknown",
+    "а"
+   ],
+   "suffix": "лар",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "PL",
+   "context": [
+    "unknown",
+    "е"
+   ],
+   "suffix": "лер",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "PL",
+   "context": [
+    "unknown",
+    "з"
+   ],
+   "suffix": "дар",
+   "support": 2,
+   "against": 1
+  },
+  {
+   "slot": "PL",
+   "context": [
+    "unknown",
+    "к"
+   ],
+   "suffix": "тер",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "PL",
+   "context": [
+    "unknown",
+    "л"
+   ],
+   "suffix": "дар",
+   "support": 2,
+   "against": 2
+  },
+  {
+   "slot": "PL",
+   "context": [
+    "unknown",
+    "м"
+   ],
+   "suffix": "дер",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "PL",
+   "context": [
+    "unknown",
+    "н"
+   ],
+   "suffix": "дар",
+   "support": 2,
+   "against": 1
+  },
+  {
+   "slot": "PL",
+   "context": [
+    "unknown",
+    "р"
+   ],
+   "suffix": "лер",
+   "support": 2,
+   "against": 1
+  },
+  {
+   "slot": "PL",
+   "context": [
+    "unknown",
+    "у"
+   ],
+   "suffix": "лар",
+   "support": 2,
+   "against": 0
+  },
+  {
+   "slot": "PL",
+   "context": [
+    "unknown",
+    "ы"
+   ],
+   "suffix": "лар",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "PL",
+   "context": [
+    "unknown",
+    "і"
+   ],
+   "suffix": "лер",
+   "support": 1,
+   "against": 0
+  },
+  {
+   "slot": "PL",
+   "context": [
+    "unknown",
+    "қ"
+   ],
+   "suffix": "тар",
+   "support": 2,
+   "against": 0
+  }
+ ],
+ "notes": "Saved by the loop, not by the model.",
+ "held_out_accuracy": 0.3537,
+ "history": []
+}
